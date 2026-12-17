@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.env*
+!.env.example
+config.json
+state.json
+attention.json
+history_index.json
+chrome_profile/
+logs/
+*.lock
+*.jpg
+*.png
+*.jsonl
