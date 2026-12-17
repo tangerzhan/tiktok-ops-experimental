@@ -13,3 +13,5 @@ profiles/
 *.jpg
 *.png
 *.jsonl
+
+.tiktok-ops/
