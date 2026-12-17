@@ -1,0 +1,30 @@
+{
+  "account_id": "replace-with-local-id",
+  "enabled": false,
+  "tiktok_handle": "@replace-me",
+  "public_identity": "",
+  "goal": "",
+  "audience": {"languages": [], "regions": [], "interests": []},
+  "content": {
+    "core_topics": [],
+    "adjacent_topics": [],
+    "excluded_topics": [],
+    "search_seeds": [],
+    "priority_creators": [],
+    "verified_project_facts": [],
+    "spoiler_policy": "avoid"
+  },
+  "voice": {"language": "", "style": "", "usual_word_range": [6, 12], "emoji": "occasional"},
+  "promotion": {"unsolicited_links": false, "mention_own_work_when": "only when directly relevant; disclose creator relationship"},
+  "runtime": {
+    "browser_profile_path": "",
+    "ledger_path": "",
+    "notion_data_source_id": "",
+    "timezone": "",
+    "daily_maximum": null,
+    "minimum_interval_minutes": null,
+    "maximum_interval_minutes": null,
+    "notification_channel": ""
+  },
+  "confirmed_at": null
+}
