@@ -1,8 +1,16 @@
 import unittest
-from recovery import recovery_decision
+from recovery import recovery_decision,selection_only_error
 
 
 class RecoveryTests(unittest.TestCase):
+    def test_selection_failure_is_not_an_unknown_submission(self):
+        result={'status':'error','sent':False}
+        safe=selection_only_error(result,[],True)
+        self.assertTrue(safe)
+        self.assertEqual(recovery_decision(result,{},safe)['mode'],'retry')
+        self.assertFalse(selection_only_error(result,[{'stage':'submitting'}],True))
+        self.assertFalse(selection_only_error(result,[],False))
+        self.assertFalse(selection_only_error({'status':'human_action_required','sent':False},[],True))
     def test_unknown_submission_requires_reconciliation(self):
         self.assertEqual(recovery_decision({"sent": True, "verified": False}, {})["mode"], "reconcile")
 

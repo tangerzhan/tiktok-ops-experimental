@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "status",
+    "platform",
+    "sent",
+    "verified",
+    "notion_logged",
+    "summary",
+    "human_action_reason",
+    "recovery_resolved"
+  ],
+  "properties": {
+    "recovery_resolved": {"type": "boolean", "description": "True only after current evidence confirms the recovery blocker is resolved; otherwise false."},
+    "status": {
+      "type": "string",
+      "enum": ["sent", "no_candidate", "human_action_required", "platform_limited", "error"]
+    },
+    "platform": {
+      "type": "string",
+      "enum": ["reddit", "tiktok", "none"]
+    },
+    "sent": {"type": "boolean"},
+    "verified": {"type": "boolean"},
+    "notion_logged": {"type": "boolean"},
+    "summary": {"type": "string"},
+    "human_action_reason": {"type": "string"}
+  }
+}

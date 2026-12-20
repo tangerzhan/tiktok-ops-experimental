@@ -22,3 +22,7 @@ description: Initialize a single local TikTok account workflow, find relevant vi
 默认没有后台任务；用户要求定时运行时才配置本机调度，并验证实际安装结果。不能声称安装 skill 就获得无人值守能力。
 
 回帖结果必须有真实页面证据。按已发布、待核验、待同步分别汇报。重复跨视频互动失败时停止写入并诊断，尊重平台限制。
+
+## 程序安装与更新
+
+需要自动运行时读取 [INSTALL.md](INSTALL.md)。运行 initialize.py 前确认账号资料；初始化不启用发送。经用户授权才运行 runner.py arm 和安装本机任务。实际提交只通过 comment_action.py；读取不到 profile 时不得继承他人账号信息。安装目录是程序的 workspace，profile 位于该目录 .tiktok-ops/profile.json。更新保留 config.json、state.json、comments.sqlite3 与 logs/，不得删除账本以解决冲突。

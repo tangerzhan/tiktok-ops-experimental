@@ -17,11 +17,11 @@
 
 ## 初始化模板
 
-复制 account-profile.example.json，填写后保存为当前工作区 .tiktok-ops/profile.json，不提交真实账号资料到公共仓库。enabled 默认 false。示例只是数据结构，目前没有独立后台调度器，助手按 SKILL.md 读取该文件；仅安装文件不启动任务。
+复制 account-profile.example.json，填写后保存为当前工作区 .tiktok-ops/profile.json，不提交真实账号资料到公共仓库。enabled 默认 false。示例只是数据结构，程序安装与调度见 INSTALL.md；助手按 SKILL.md 读取该文件。下载不会自动启动任务，首次初始化后的发布仍为关闭。
 
 ## 每次使用
 
-读取本机工作区 .tiktok-ops/profile.json，核对真实登录身份、间隔和记录。每台电脑只负责一个账号，不实现账号切换。候选、提交账本和记录保留在本机 .tiktok-ops/ 下。不要上传真实配置或凭据。
+读取本机工作区 .tiktok-ops/profile.json，核对真实登录身份、间隔和记录。每台电脑只负责一个账号，不实现账号切换。候选与 profile 保留在本机 .tiktok-ops/ 下；账本 comments.sqlite3、状态与 logs/ 保留在安装目录并由 .gitignore 排除。不要上传真实配置或凭据。
 
 ## 示例：AI 短剧 / 故事创作者
 

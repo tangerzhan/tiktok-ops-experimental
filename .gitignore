@@ -15,3 +15,10 @@ profiles/
 *.jsonl
 
 .tiktok-ops/
+
+*.sqlite*
+*.lease.json
+*.tmp
+.venv/
+upload_repo.py
+payload*.json
